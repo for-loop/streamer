@@ -123,7 +123,7 @@ JDBCSinkConnector tile should be available when the "Add Connector" button is cl
 
 1. Click on `connect-default` cluster
 2. Click on "Upload connector config file" button
-3. Select `connector_malstrek-sink_config.json` (in malstrek repo)
+3. Select `connector_malstrek-starter-sink_config.json` (in malstrek repo)
 4. Edit the user and password fields in the Control Center
 5. Launch the connector
 
